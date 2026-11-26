@@ -15,18 +15,6 @@ A personal AI-powered art journal where you can describe your artwork ideas and 
 - **Backend:** Node.js, Express
 - **AI:** Anthropic Claude API (claude-sonnet)
 
-## Getting Started
-
-1. Clone the repo
-git clone https://github.com/LinahSofi/Art-Journal-Agent.git
-2. Install dependencies
-npm install
-3. Create a `.env` file and add your Anthropic API key
-ANTHROPIC_API_KEY=your_key_here
-4. Start the server
-node server.js
-5. Open your browser at `http://localhost:3000`
-
 ## About
 
 Built by Linah Sofi — emerging artist, AI annotator, and full stack developer in the Bay Area.
